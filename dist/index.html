@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rustgram</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <nav class="sidebar">
+        <div class="logo">Rustgram</div>
+        <ul class="nav">
+          <li class="nav-item active"><span class="nav-icon" data-icon="home"></span> Home</li>
+          <li class="nav-item"><span class="nav-icon" data-icon="search"></span> Search</li>
+          <li class="nav-item"><span class="nav-icon" data-icon="explore"></span> Explore</li>
+          <li class="nav-item"><span class="nav-icon" data-icon="send"></span> Messages</li>
+          <li class="nav-item"><span class="nav-icon" data-icon="heart"></span> Notifications</li>
+          <li class="nav-item"><span class="nav-icon" data-icon="create"></span> Create</li>
+          <li class="nav-item"><span class="nav-icon" data-icon="profile"></span> Profile</li>
+        </ul>
+        <div class="sidebar-footer">
+          <span class="dot"></span> demo build
+        </div>
+      </nav>
+
+      <main class="feed">
+        <div class="stories" id="stories"></div>
+        <div id="posts"></div>
+      </main>
+
+      <aside class="side">
+        <div class="me">
+          <div class="avatar me-avatar">Y</div>
+          <div>
+            <div class="me-name">auxdev2</div>
+            <div class="me-sub">Youssef</div>
+          </div>
+          <button class="link">Switch</button>
+        </div>
+        <div class="side-head">
+          <span>Suggested for you</span>
+          <button class="link">See all</button>
+        </div>
+        <div id="suggestions"></div>
+        <p class="fineprint">
+          Rustgram is a demo interface. No account is connected yet.
+        </p>
+      </aside>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
