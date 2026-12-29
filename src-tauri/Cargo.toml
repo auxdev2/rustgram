@@ -1,0 +1,18 @@
+[package]
+name = "rustgram"
+version = "0.1.0"
+edition = "2021"
+description = "An ad-free Instagram client for Linux, Windows and Android, built in Rust"
+license = "MIT"
+repository = "https://github.com/auxdev2/rustgram"
+authors = ["auxdev2"]
+
+[lib]
+name = "rustgram_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
